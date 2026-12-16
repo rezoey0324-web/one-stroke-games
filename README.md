@@ -14,6 +14,8 @@ Draw a single line to start an offline browser experience. Download an HTML file
 
 [下载离线互动版](https://github.com/rezoey0324-web/one-stroke-games/raw/refs/heads/main/one-stroke-flight.html)
 
+[完整演示 · 1080p60](https://github.com/rezoey0324-web/one-stroke-games/releases/download/flight-v1.0.0/one-stroke-flight-demo-1080p60.mp4) · [手机观看 · 720p](https://github.com/rezoey0324-web/one-stroke-games/releases/download/flight-v1.0.0/one-stroke-flight-demo-720p.mp4) · [纯飞行 · 27 秒](https://github.com/rezoey0324-web/one-stroke-games/releases/download/flight-v1.0.0/one-stroke-flight-1080p60.mp4) · [高码率互动版](https://github.com/rezoey0324-web/one-stroke-games/releases/download/flight-v1.0.0/one-stroke-flight.html)
+
 下载后用桌面浏览器打开 HTML。按住左下角的朱印，向右画出山脊，或点「试用示例」。点击「御剑入画」，从墨色山水进入实景航拍。笔迹决定画卷中的山形，飞行段沿预先剪辑好的固定航线播放。
 
 Draw from the red seal toward the right, then select **御剑入画**. Your stroke shapes the ink landscape. The flight follows a prerecorded route.
